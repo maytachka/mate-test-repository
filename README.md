@@ -1,3 +1,3 @@
 # mate-test-repository
 
-I am studying at Mate Academy!
+I'm studying at Mate Academy!
